@@ -1,6 +1,6 @@
 {
   "_comment": "US SQUARE 週次自動運用タスクの状態管理ファイル。Claudeの週次スケジュールタスクが毎回読み書きします。",
-  "last_run_date": "2026-11-14",
+  "last_run_date": "2026-11-29",
   "freshness_rotation": {
     "page_order": [
       "tax.html",
@@ -21,12 +21,12 @@
       "us-stock-tax.html",
       "hotel-tax.html"
     ],
-    "next_index": 10,
+    "next_index": 11,
     "last_checked": {
-      "page": "landmarks.html",
-      "date": "2026-11-14",
-      "result": "no-change",
-      "note": "国立公園は63（NPS、2026年時点の各種まとめでも63）でページ記載と一致。次回はesta.html。"
+      "page": "esta.html",
+      "date": "2026-11-29",
+      "result": "要確認",
+      "note": "ESTA料金は本文$40.27。検索結果では民間サイトが$40.62と記載しており差異あり。CBP公式で確認できなかったため書き換えず。次回はindex.html。"
     }
   },
   "content_pipeline": {
@@ -214,9 +214,9 @@
     ]
   },
   "monitoring": {
-    "last_policy_center_check": "2026-11-14",
-    "last_search_console_check": "2026-11-14",
-    "search_console_note": "AdSenseポリシーセンター：問題なし。Search Consoleインデックス：登録58／未登録607（404が136、代替ページ49、リダイレクト5、重複2、検出-未登録281、クロール済み-未登録134）。登録数は前回65→58に減少、要注視。hotel-tax.html・us-stock-tax.html・travel-insurance.htmlはインデックス登録リクエスト推奨。"
+    "last_policy_center_check": "2026-11-29",
+    "last_search_console_check": "2026-11-29",
+    "search_console_note": "AdSenseポリシーセンター：問題なし。インデックス登録72（前回58）／未登録604（404が140、代替ページ48、リダイレクト4、重複1、検出-未登録282、クロール済み-未登録129）。minimum-wage.htmlのインデックス登録をリクエスト済み(11/29)。"
   },
   "incidents": [
     {
@@ -646,6 +646,74 @@
         "clicks": 1
       },
       "note": "過去7日間の推定収益は全体で¥4、今月¥10、残高¥2,734。クエリ上位：アメリカ 最低賃金 日本円(88+88、クリック0)、アメリカの消費税はいくら(60)、アメリカ 家賃 相場(65)、アメリカ消費税いくら(33)。クリックは前回50→42、表示は3,710→4,080。"
+    },
+    {
+      "date": "2026-11-29",
+      "search_console_28d": {
+        "clicks": 57,
+        "impressions": 4670,
+        "ctr": "1.2%",
+        "avg_position": 9.9,
+        "top_pages": [
+          {
+            "url": "tax.html",
+            "clicks": 14,
+            "impressions": 1405
+          },
+          {
+            "url": "japanese.html",
+            "clicks": 7,
+            "impressions": 823
+          },
+          {
+            "url": "minimum-wage.html",
+            "clicks": 2,
+            "impressions": 769
+          },
+          {
+            "url": "rent.html",
+            "clicks": 7,
+            "impressions": 403
+          },
+          {
+            "url": "customs.html",
+            "clicks": 6,
+            "impressions": 162
+          },
+          {
+            "url": "cost-of-living.html",
+            "clicks": 2,
+            "impressions": 204
+          },
+          {
+            "url": "guns.html",
+            "clicks": 3,
+            "impressions": 134
+          },
+          {
+            "url": "crime.html",
+            "clicks": 3,
+            "impressions": 119
+          },
+          {
+            "url": "alcohol.html",
+            "clicks": 5,
+            "impressions": 127
+          }
+        ]
+      },
+      "adsense_28d_account_all_sites": {
+        "pageviews": 430,
+        "revenue_jpy": 45,
+        "ad_clicks": 0,
+        "cpc_jpy": 0
+      },
+      "adsense_30d_us_site": {
+        "pageviews": 284,
+        "revenue_jpy": 16,
+        "clicks": 0
+      },
+      "note": "前回(11/14)比：クリック42→57、表示4,080→4,670、順位10.1→9.9。AdSense収益は28日で45円、広告クリック0。過去7日間の推定収益は全体で6円、残高2,734円。"
     }
   ],
   "seo_changes": [
@@ -697,6 +765,113 @@
       "old_title": "アメリカの消費税はいくら？州別の税率一覧と計算方法【2026年版】 | US SQUARE",
       "new_title": "アメリカの消費税はいくら・何％？全50州の税率一覧と計算方法【2026年版】 | US SQUARE",
       "reason": "表示約1,000回・CTR約1%・平均順位約15.7。検索語「アメリカの消費税はいくら」(60)・「アメリカ消費税いくら」(33)・「何パーセント」(20+20)に合わせtitle/meta/og/H1を調整。FAQに「何パーセント」「ワシントン州」「ホテル代にも消費税」を追加し、カリフォルニア州の誤記（州税8.99%→州税7.25%・合算平均8.99%）を修正。hotel-tax.htmlへの内部リンクも追加。"
+    },
+    {
+      "date": "2026-11-29",
+      "file": "minimum-wage.html",
+      "old_title": "アメリカの最低賃金は日本円でいくら？州別の時給一覧と日本との比較【2026年版】 | US SQUARE",
+      "new_title": "アメリカの最低賃金は日本円でいくら？全50州の時給一覧と月収換算【2026年版】 | US SQUARE",
+      "target_queries": [
+        "アメリカ 最低賃金 日本 円(149表示)",
+        "アメリカ 最低賃金 日本円(93)",
+        "アメリカの最低賃金はいくら",
+        "アメリカ 時給 日本円"
+      ],
+      "reason": "表示769・クリック2・平均順位7.7（CTR0.3%）。本文が薄かったため、全50州＋D.C.の一覧表（日本円換算つき・米労働省2026/11/5更新値）、月収・年収換算、冒頭の結論、見える形のFAQ（5問追加）を追加。フロリダ・オレゴン・D.C.の古い/誤った記載を修正。cost-of-living.htmlから内部リンクを追加。Search Consoleでインデックス登録をリクエスト済み。"
+    }
+  ],
+  "page_metrics_history": [
+    {
+      "date": "2026-11-29",
+      "file": "tax.html",
+      "impressions": 1405,
+      "clicks": 14,
+      "ctr": "1.0%",
+      "position": 10.6
+    },
+    {
+      "date": "2026-11-29",
+      "file": "japanese.html",
+      "impressions": 823,
+      "clicks": 7,
+      "ctr": "0.9%",
+      "position": null
+    },
+    {
+      "date": "2026-11-29",
+      "file": "minimum-wage.html",
+      "impressions": 769,
+      "clicks": 2,
+      "ctr": "0.3%",
+      "position": 7.7
+    },
+    {
+      "date": "2026-11-29",
+      "file": "rent.html",
+      "impressions": 403,
+      "clicks": 7,
+      "ctr": "1.7%",
+      "position": null
+    },
+    {
+      "date": "2026-11-29",
+      "file": "customs.html",
+      "impressions": 162,
+      "clicks": 6,
+      "ctr": "3.7%",
+      "position": null
+    },
+    {
+      "date": "2026-11-29",
+      "file": "cost-of-living.html",
+      "impressions": 204,
+      "clicks": 2,
+      "ctr": "1.0%",
+      "position": null
+    },
+    {
+      "date": "2026-11-29",
+      "file": "guns.html",
+      "impressions": 134,
+      "clicks": 3,
+      "ctr": "2.2%",
+      "position": null
+    },
+    {
+      "date": "2026-11-29",
+      "file": "crime.html",
+      "impressions": 119,
+      "clicks": 3,
+      "ctr": "2.5%",
+      "position": null
+    },
+    {
+      "date": "2026-11-29",
+      "file": "alcohol.html",
+      "impressions": 127,
+      "clicks": 5,
+      "ctr": "3.9%",
+      "position": null
+    }
+  ],
+  "index_history": [
+    {
+      "date": "2026-11-14",
+      "registered": 58,
+      "unregistered": 607
+    },
+    {
+      "date": "2026-11-29",
+      "registered": 72,
+      "unregistered": 604,
+      "reasons": {
+        "404": 140,
+        "代替ページ(canonical)": 48,
+        "リダイレクト": 4,
+        "重複": 1,
+        "検出-未登録": 282,
+        "クロール済み-未登録": 129
+      }
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "_comment": "US SQUARE 週次自動運用タスクの状態管理ファイル。Claudeの週次スケジュールタスクが毎回読み書きします。",
-  "last_run_date": "2026-11-29",
+  "last_run_date": "2026-12-06",
   "freshness_rotation": {
     "page_order": [
       "tax.html",
@@ -21,12 +21,12 @@
       "us-stock-tax.html",
       "hotel-tax.html"
     ],
-    "next_index": 11,
+    "next_index": 12,
     "last_checked": {
-      "page": "esta.html",
-      "date": "2026-11-29",
-      "result": "要確認",
-      "note": "ESTA料金は本文$40.27。検索結果では民間サイトが$40.62と記載しており差異あり。CBP公式で確認できなかったため書き換えず。次回はindex.html。"
+      "page": "index.html",
+      "date": "2026-12-06",
+      "result": "更新",
+      "note": "消費税・日本人・ESTAのカード文言を最新化(ESTA $40.62)。他のカードの数値は今回一次資料で再確認していない。次回はstudy-abroad.html。"
     }
   },
   "content_pipeline": {
@@ -214,9 +214,9 @@
     ]
   },
   "monitoring": {
-    "last_policy_center_check": "2026-11-29",
-    "last_search_console_check": "2026-11-29",
-    "search_console_note": "AdSenseポリシーセンター：問題なし。インデックス登録72（前回58）／未登録604（404が140、代替ページ48、リダイレクト4、重複1、検出-未登録282、クロール済み-未登録129）。minimum-wage.htmlのインデックス登録をリクエスト済み(11/29)。"
+    "last_policy_center_check": "2026-12-06",
+    "last_search_console_check": "2026-12-06",
+    "search_console_note": "AdSenseポリシーセンター：問題なし。インデックス登録82(前回72)／未登録598。tax・japanese・estaの登録をリクエスト済み(12/6)。tornado.htmlがhttp版アドレスで検索実績に出ている(ページの正規指定はhttps)。"
   },
   "incidents": [
     {
@@ -714,6 +714,23 @@
         "clicks": 0
       },
       "note": "前回(11/14)比：クリック42→57、表示4,080→4,670、順位10.1→9.9。AdSense収益は28日で45円、広告クリック0。過去7日間の推定収益は全体で6円、残高2,734円。"
+    },
+    {
+      "date": "2026-12-06",
+      "clicks": 53,
+      "impressions": 5460,
+      "ctr": "1.0%",
+      "avg_position": 9.3,
+      "pageviews": 323,
+      "revenue_jpy": 43,
+      "adsense_clicks": 2,
+      "adsense_28d_account_all_sites": {
+        "pageviews": 516,
+        "revenue_jpy": 46,
+        "ad_clicks": 2,
+        "cpc_jpy": 23
+      },
+      "note": "検索は過去28日(11/6-12/3)、us.bloomsfun.comで絞り込み。pageviews/revenue_jpy/adsense_clicksはusサイトの過去30日。残高2,760円、過去7日33円(全体)。"
     }
   ],
   "seo_changes": [
@@ -778,6 +795,70 @@
         "アメリカ 時給 日本円"
       ],
       "reason": "表示769・クリック2・平均順位7.7（CTR0.3%）。本文が薄かったため、全50州＋D.C.の一覧表（日本円換算つき・米労働省2026/11/5更新値）、月収・年収換算、冒頭の結論、見える形のFAQ（5問追加）を追加。フロリダ・オレゴン・D.C.の古い/誤った記載を修正。cost-of-living.htmlから内部リンクを追加。Search Consoleでインデックス登録をリクエスト済み。"
+    },
+    {
+      "date": "2026-12-06",
+      "file": "tax.html",
+      "type": "result",
+      "of": "2026-11-14",
+      "result": "表示991→1,901、クリック10→12、順位8.3。表示は増えたがCTRは約1.0%→0.6%に低下。"
+    },
+    {
+      "date": "2026-12-06",
+      "file": "rent.html",
+      "type": "result",
+      "of": "2026-11-07",
+      "result": "表示229→482、クリック2→7、順位9.1→8.5。改善。"
+    },
+    {
+      "date": "2026-12-06",
+      "file": "japanese.html",
+      "type": "result",
+      "of": "2026-10-17",
+      "result": "表示972→829、クリック15→4、順位7.4→8.3。悪化。"
+    },
+    {
+      "date": "2026-12-06",
+      "file": "income-tax.html",
+      "type": "result",
+      "of": "2026-10-24",
+      "result": "表示154→293、クリック0→3、順位69.7→19.8。改善。"
+    },
+    {
+      "date": "2026-12-06",
+      "file": "tax.html",
+      "old_title": "アメリカの消費税はいくら・何％？全50州の税率一覧と計算方法【2026年版】 | US SQUARE",
+      "new_title": "アメリカの消費税は何％？0％の州は5つ・全50州の税率一覧とランキング【2026年版】 | US SQUARE",
+      "target_queries": [
+        "アメリカ 消費税",
+        "アメリカ消費税0の州",
+        "アメリカ 州税 一覧",
+        "アメリカ 消費税 ランキング",
+        "アメリカの消費税はいくら"
+      ],
+      "reason": "題名で全50州一覧をうたいながら表は上位10州と0%の5州だけだった。全50州+DCの表(Tax Foundation 2026年7月1日時点)、旅行先早見表、冒頭の結論を追加。ルイジアナの旅行者向け還付(2024年7月終了)、ルイジアナ州税率、NYの靴の例の誤りを修正。customs.htmlから内部リンク追加。登録リクエスト済み。"
+    },
+    {
+      "date": "2026-12-06",
+      "file": "japanese.html",
+      "old_title": "アメリカに住む日本人は何人？在留邦人41.6万人と州別の日系人口【2025年版】 | US SQUARE",
+      "new_title": "アメリカに住んでる日本人の数は41.6万人｜都市別ランキングと5年の推移【2025年10月統計】 | US SQUARE",
+      "target_queries": [
+        "アメリカに住んでる日本人の数",
+        "アメリカ 日本人 人口",
+        "アメリカにいる日本人の数"
+      ],
+      "reason": "表示829・クリック4(CTR0.5%)。外務省統計の都市別ランキング(米国13都市)、5年推移、国別比較、FAQ3問を追加。rent.htmlから内部リンク追加。登録リクエスト済み。"
+    },
+    {
+      "date": "2026-12-06",
+      "file": "esta.html",
+      "old_title": "ESTA申請はいくら？2026年に$40.27へ値上げ｜申請方法・有効期間を解説 | US SQUARE",
+      "new_title": "ESTA申請はいくら？2026年10月から$40.62｜申請方法・有効期間を解説 | US SQUARE",
+      "target_queries": [
+        "ESTA 料金"
+      ],
+      "reason": "料金の誤り修正。Federal Register(2026-10-01公示)で2026-10-16から$40.62を確認。index.html・landmarks.htmlの記載も修正。登録リクエスト済み。"
     }
   ],
   "page_metrics_history": [
@@ -852,6 +933,86 @@
       "clicks": 5,
       "ctr": "3.9%",
       "position": null
+    },
+    {
+      "date": "2026-12-06",
+      "file": "tax.html",
+      "impressions": 1901,
+      "clicks": 12,
+      "ctr": "0.6%",
+      "position": 8.3
+    },
+    {
+      "date": "2026-12-06",
+      "file": "japanese.html",
+      "impressions": 829,
+      "clicks": 4,
+      "ctr": "0.5%",
+      "position": 8.3
+    },
+    {
+      "date": "2026-12-06",
+      "file": "minimum-wage.html",
+      "impressions": 798,
+      "clicks": 2,
+      "ctr": "0.3%",
+      "position": 7.3
+    },
+    {
+      "date": "2026-12-06",
+      "file": "rent.html",
+      "impressions": 482,
+      "clicks": 7,
+      "ctr": "1.5%",
+      "position": 8.5
+    },
+    {
+      "date": "2026-12-06",
+      "file": "income-tax.html",
+      "impressions": 293,
+      "clicks": 3,
+      "ctr": "1.0%",
+      "position": 19.8
+    },
+    {
+      "date": "2026-12-06",
+      "file": "cost-of-living.html",
+      "impressions": 289,
+      "clicks": 4,
+      "ctr": "1.4%",
+      "position": 8.7
+    },
+    {
+      "date": "2026-12-06",
+      "file": "tornado.html",
+      "impressions": 160,
+      "clicks": 3,
+      "ctr": "1.9%",
+      "position": 7.5
+    },
+    {
+      "date": "2026-12-06",
+      "file": "customs.html",
+      "impressions": 147,
+      "clicks": 3,
+      "ctr": "2.0%",
+      "position": 9.7
+    },
+    {
+      "date": "2026-12-06",
+      "file": "guns.html",
+      "impressions": 138,
+      "clicks": 5,
+      "ctr": "3.6%",
+      "position": 7.8
+    },
+    {
+      "date": "2026-12-06",
+      "file": "crime.html",
+      "impressions": 128,
+      "clicks": 4,
+      "ctr": "3.1%",
+      "position": 7.9
     }
   ],
   "index_history": [
@@ -871,6 +1032,19 @@
         "重複": 1,
         "検出-未登録": 282,
         "クロール済み-未登録": 129
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "registered": 82,
+      "unregistered": 598,
+      "reasons": {
+        "404": 140,
+        "代替ページ(canonical)": 48,
+        "リダイレクト": 4,
+        "重複": 1,
+        "検出-未登録": 277,
+        "クロール済み-未登録": 128
       }
     }
   ]

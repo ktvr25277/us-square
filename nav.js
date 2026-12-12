@@ -32,7 +32,8 @@
       ['ESTA申請', 'esta.html'],
       ['アメリカ入国の税関ルール', 'customs.html'],
       ['海外旅行保険と医療費', 'travel-insurance.html'],
-      ['ホテルの宿泊税・リゾートフィー', 'hotel-tax.html']
+      ['ホテルの宿泊税・リゾートフィー', 'hotel-tax.html'],
+      ['学生ビザの費用', 'student-visa.html']
     ]}
   ];
 

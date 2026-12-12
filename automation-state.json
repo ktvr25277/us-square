@@ -1,6 +1,6 @@
 {
   "_comment": "US SQUARE 週次自動運用タスクの状態管理ファイル。Claudeの週次スケジュールタスクが毎回読み書きします。",
-  "last_run_date": "2026-12-06",
+  "last_run_date": "2026-12-13",
   "freshness_rotation": {
     "page_order": [
       "tax.html",
@@ -19,14 +19,15 @@
       "customs.html",
       "travel-insurance.html",
       "us-stock-tax.html",
-      "hotel-tax.html"
+      "hotel-tax.html",
+      "student-visa.html"
     ],
-    "next_index": 12,
+    "next_index": 13,
     "last_checked": {
-      "page": "index.html",
-      "date": "2026-12-06",
+      "page": "study-abroad.html",
+      "date": "2026-12-13",
       "result": "更新",
-      "note": "消費税・日本人・ESTAのカード文言を最新化(ESTA $40.62)。他のカードの数値は今回一次資料で再確認していない。次回はstudy-abroad.html。"
+      "note": "College Board 2026-27(州内$12,290/州外$32,730/私立$46,350)とOpen Doors 2026(国際学生1,146,163人・日本12,456人)に差し替え。日本人の学部/院の内訳は2025/26分を確認できず削除。次回はcustoms.html。"
     }
   },
   "content_pipeline": {
@@ -98,8 +99,8 @@
       {
         "topic": "アメリカの学生ビザ（F-1）・就労ビザの種類と費用",
         "source_hint": "国務省/USCIS",
-        "status": "pending",
-        "note": "2026-10-24追加。高CPC見込み（保険・通信・送金・ビザ・投資）"
+        "status": "published",
+        "note": "2026-12-13 学生ビザ(F-1)の費用として公開。就労ビザは未作成。"
       },
       {
         "topic": "米国株の配当・譲渡益にかかる税金（日本居住者）",
@@ -210,13 +211,22 @@
         "category": "日本人・観光",
         "target_query": "アメリカ ホテル 税金 / アメリカ ホテル リゾートフィー / アメリカ 宿泊税",
         "reason": "ホテル・旅行系は高CPC。tax.htmlの消費税系クエリ（表示計約1,000）から自然に誘導できる。NYC財務局の公式案内（合計14.75%＋$1.50）とFTC総額表示規則（16 CFR Part 464、2025-05-12施行）の一次情報で構成。ラスベガス・ハワイの税率は民間資料（RoomMaster 2026）で補足したため、次回以降に公式サイトで再確認推奨。"
+      },
+      {
+        "date": "2026-12-13",
+        "topic": "アメリカ学生ビザ（F-1）の費用",
+        "filename": "student-visa.html",
+        "url": "https://us.bloomsfun.com/student-visa.html",
+        "category": "日本人・観光",
+        "target_query": "アメリカ 学生ビザ 費用 / F-1ビザ 申請料",
+        "reason": "渡航前にお金を払う場面で広告単価が見込め、留学費用・ESTAページと内部リンクできる。料金は国務省・ICE・各国政府の公式ページで確認。"
       }
     ]
   },
   "monitoring": {
-    "last_policy_center_check": "2026-12-06",
-    "last_search_console_check": "2026-12-06",
-    "search_console_note": "AdSenseポリシーセンター：問題なし。インデックス登録82(前回72)／未登録598。tax・japanese・estaの登録をリクエスト済み(12/6)。tornado.htmlがhttp版アドレスで検索実績に出ている(ページの正規指定はhttps)。"
+    "last_policy_center_check": "2026-12-13",
+    "last_search_console_check": "2026-12-13",
+    "search_console_note": "AdSenseポリシーセンター：問題なし。インデックス登録86(前回82)／未登録600。student-visa・cost-of-living・income-taxの登録をリクエスト済み。http版がHTTPSへ転送されない(GitHub PagesのEnforce HTTPSが未設定の可能性)。要確認：.github/scripts/update-maps.js が所得税の画像に無関係な図を取り込み、画像更新時にtax/income-tax/indexの「年版」表記を書き換える。"
   },
   "incidents": [
     {
@@ -731,6 +741,23 @@
         "cpc_jpy": 23
       },
       "note": "検索は過去28日(11/6-12/3)、us.bloomsfun.comで絞り込み。pageviews/revenue_jpy/adsense_clicksはusサイトの過去30日。残高2,760円、過去7日33円(全体)。"
+    },
+    {
+      "date": "2026-12-13",
+      "clicks": 81,
+      "impressions": 7290,
+      "ctr": "1.1%",
+      "avg_position": 9.6,
+      "pageviews": 402,
+      "revenue_jpy": 67,
+      "adsense_clicks": 4,
+      "adsense_28d_account_all_sites": {
+        "pageviews": 706,
+        "page_rpm_jpy": 102,
+        "ad_clicks": 4,
+        "cpc_jpy": 18
+      },
+      "note": "検索は過去28日(11/13-12/10)、usサイトに絞り込み。pageviews/revenue_jpy/adsense_clicksはusサイトの過去30日。残高2,760円、過去7日30円(全体)。"
     }
   ],
   "seo_changes": [
@@ -859,6 +886,39 @@
         "ESTA 料金"
       ],
       "reason": "料金の誤り修正。Federal Register(2026-10-01公示)で2026-10-16から$40.62を確認。index.html・landmarks.htmlの記載も修正。登録リクエスト済み。"
+    },
+    {
+      "date": "2026-12-13",
+      "file": "minimum-wage.html",
+      "type": "result",
+      "of": "2026-11-29",
+      "result": "表示769→863、クリック2→2、順位7.7→7.3。順位は上がったがクリックは増えず(主な検索語は4〜5位で0クリック。検索画面上で答えが完結している可能性)。"
+    },
+    {
+      "date": "2026-12-13",
+      "file": "cost-of-living.html",
+      "old_title": "州別の生活コスト比較（2026年第2四半期版） | US SQUARE",
+      "new_title": "アメリカの物価が安い州・高い州ランキング｜全50州の生活費指数【2026年】 | US SQUARE",
+      "target_queries": [
+        "アメリカ 物価 安い州",
+        "アメリカ 物価",
+        "アメリカ 物価ランキング",
+        "アメリカ 物価高い州"
+      ],
+      "reason": "表示495・クリック10・順位8.6。地図画像が生活費と無関係(州税収の地図)だったため正しい地図を作成。MERIC 2026年第3四半期の全50州+DCの順位表、換算表、FAQを追加し、根拠のない都市別の金額を削除。登録リクエスト済み。"
+    },
+    {
+      "date": "2026-12-13",
+      "file": "income-tax.html",
+      "old_title": "アメリカの所得税率は？州別ランキング｜所得税ゼロの9州・最高13.3%【2025年版】 | US SQUARE",
+      "new_title": "アメリカの所得税率は何％？全50州の州税ランキングと連邦税率【2026年】 | US SQUARE",
+      "target_queries": [
+        "アメリカ 所得税率",
+        "アメリカ 州税 ランキング",
+        "アメリカ 所得税 州",
+        "アメリカ 所得税 最高税率"
+      ],
+      "reason": "表示333・クリック3・順位19.5。地図画像がスポーツ賭博の税率の地図に自動で差し替わっていた。Tax Foundation 2026の全50州表とIRS 2026の連邦税率、計算例、FAQを追加し、一律税率3州(正しくは15州)などの誤りを修正。登録リクエスト済み。"
     }
   ],
   "page_metrics_history": [
@@ -1013,6 +1073,86 @@
       "clicks": 4,
       "ctr": "3.1%",
       "position": 7.9
+    },
+    {
+      "date": "2026-12-13",
+      "file": "tax.html",
+      "impressions": 2512,
+      "clicks": 19,
+      "ctr": "0.8%",
+      "position": 8.0
+    },
+    {
+      "date": "2026-12-13",
+      "file": "japanese.html",
+      "impressions": 918,
+      "clicks": 6,
+      "ctr": "0.7%",
+      "position": 8.4
+    },
+    {
+      "date": "2026-12-13",
+      "file": "minimum-wage.html",
+      "impressions": 863,
+      "clicks": 2,
+      "ctr": "0.2%",
+      "position": 7.3
+    },
+    {
+      "date": "2026-12-13",
+      "file": "rent.html",
+      "impressions": 516,
+      "clicks": 6,
+      "ctr": "1.2%",
+      "position": 8.3
+    },
+    {
+      "date": "2026-12-13",
+      "file": "cost-of-living.html",
+      "impressions": 495,
+      "clicks": 10,
+      "ctr": "2.0%",
+      "position": 8.6
+    },
+    {
+      "date": "2026-12-13",
+      "file": "tornado.html",
+      "impressions": 368,
+      "clicks": 8,
+      "ctr": "2.2%",
+      "position": 7.9
+    },
+    {
+      "date": "2026-12-13",
+      "file": "income-tax.html",
+      "impressions": 333,
+      "clicks": 3,
+      "ctr": "0.9%",
+      "position": 19.5
+    },
+    {
+      "date": "2026-12-13",
+      "file": "customs.html",
+      "impressions": 251,
+      "clicks": 6,
+      "ctr": "2.4%",
+      "position": 8.9
+    },
+    {
+      "date": "2026-12-13",
+      "file": "crime.html",
+      "impressions": 165,
+      "clicks": 6,
+      "ctr": "3.6%",
+      "position": 8.0
+    },
+    {
+      "date": "2026-12-13",
+      "file": "guns.html",
+      "impressions": 147,
+      "clicks": 6,
+      "ctr": "4.1%",
+      "position": 8.4
     }
   ],
   "index_history": [
@@ -1045,6 +1185,19 @@
         "重複": 1,
         "検出-未登録": 277,
         "クロール済み-未登録": 128
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "registered": 86,
+      "unregistered": 600,
+      "reasons": {
+        "404": 142,
+        "代替ページ(canonical)": 56,
+        "リダイレクト": 4,
+        "重複": 1,
+        "検出-未登録": 267,
+        "クロール済み-未登録": 130
       }
     }
   ]

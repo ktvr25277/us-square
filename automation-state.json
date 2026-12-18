@@ -1,6 +1,6 @@
 {
   "_comment": "US SQUARE 週次自動運用タスクの状態管理ファイル。Claudeの週次スケジュールタスクが毎回読み書きします。",
-  "last_run_date": "2026-12-13",
+  "last_run_date": "2026-12-19",
   "freshness_rotation": {
     "page_order": [
       "tax.html",
@@ -22,12 +22,12 @@
       "hotel-tax.html",
       "student-visa.html"
     ],
-    "next_index": 13,
+    "next_index": 14,
     "last_checked": {
-      "page": "study-abroad.html",
-      "date": "2026-12-13",
-      "result": "更新",
-      "note": "College Board 2026-27(州内$12,290/州外$32,730/私立$46,350)とOpen Doors 2026(国際学生1,146,163人・日本12,456人)に差し替え。日本人の学部/院の内訳は2025/26分を確認できず削除。次回はcustoms.html。"
+      "page": "customs.html",
+      "date": "2026-12-19",
+      "result": "変更なし",
+      "note": "免税$100(訪問者)/$800(居住者)・現金$10,000(FinCEN 105)を確認。2026年6月のde minimis停止は郵便・貨物の話で旅行者の免税枠には影響なし。次回はtravel-insurance.html。"
     }
   },
   "content_pipeline": {
@@ -224,9 +224,9 @@
     ]
   },
   "monitoring": {
-    "last_policy_center_check": "2026-12-13",
-    "last_search_console_check": "2026-12-13",
-    "search_console_note": "AdSenseポリシーセンター：問題なし。インデックス登録86(前回82)／未登録600。student-visa・cost-of-living・income-taxの登録をリクエスト済み。http版がHTTPSへ転送されない(GitHub PagesのEnforce HTTPSが未設定の可能性)。要確認：.github/scripts/update-maps.js が所得税の画像に無関係な図を取り込み、画像更新時にtax/income-tax/indexの「年版」表記を書き換える。"
+    "last_policy_center_check": "2026-12-19",
+    "last_search_console_check": "2026-12-19",
+    "search_console_note": "AdSenseポリシーセンター：問題なし。インデックス登録90(前回86)／未登録597。tornado.htmlの登録リクエストは未実施(URL検査はブラウザ操作が必要)。"
   },
   "incidents": [
     {
@@ -758,6 +758,23 @@
         "cpc_jpy": 18
       },
       "note": "検索は過去28日(11/13-12/10)、usサイトに絞り込み。pageviews/revenue_jpy/adsense_clicksはusサイトの過去30日。残高2,760円、過去7日30円(全体)。"
+    },
+    {
+      "date": "2026-12-19",
+      "clicks": 102,
+      "impressions": 8900,
+      "ctr": "1.1%",
+      "avg_position": 9.8,
+      "pageviews": 463,
+      "revenue_jpy": 91,
+      "adsense_clicks": 4,
+      "adsense_28d_account_all_sites": {
+        "pageviews": 984,
+        "ad_clicks": 6,
+        "cpc_jpy": 16,
+        "page_ctr": "0.61%"
+      },
+      "note": "検索は過去28日(11/19-12/16)、usサイトに絞り込み。pageviews/revenue_jpy/adsense_clicksはusサイトの過去30日。残高2,760円、過去7日30円(全体)。前回比：クリック81→102、表示7,290→8,900、順位9.6→9.8。"
     }
   ],
   "seo_changes": [
@@ -919,6 +936,33 @@
         "アメリカ 所得税 最高税率"
       ],
       "reason": "表示333・クリック3・順位19.5。地図画像がスポーツ賭博の税率の地図に自動で差し替わっていた。Tax Foundation 2026の全50州表とIRS 2026の連邦税率、計算例、FAQを追加し、一律税率3州(正しくは15州)などの誤りを修正。登録リクエスト済み。"
+    },
+    {
+      "date": "2026-12-19",
+      "file": "tornado.html",
+      "old_title": "アメリカの竜巻はなぜ年間1,200件も発生する？州別ランキングと危険シーズン | US SQUARE",
+      "new_title": "アメリカの竜巻は年間何件？多い州ランキングと世界の国別比較【2026年】 | US SQUARE",
+      "target_queries": [
+        "竜巻 アメリカ",
+        "竜巻 世界 ランキング",
+        "アメリカ 竜巻 多い州",
+        "竜巻 多い国 ランキング",
+        "アメリカ トルネード どこ"
+      ],
+      "reason": "表示612・クリック10・順位約8。検索語に答える長期平均の州別トップ10(NOAA/NCEI 1989-2019、FOX Weather経由)、冒頭の結論、国別比較(カナダ61・メキシコ50・英30)と気象庁の面積あたり比較、FAQ3問を追加。"
+    },
+    {
+      "date": "2026-12-19",
+      "file": "minimum-wage.html",
+      "type": "result",
+      "of": "2026-11-29",
+      "result": "表示769→943、クリック2→4、順位7.3→6.9。主な検索語(アメリカ 最低賃金 日本円163回)は依然0クリック。"
+    },
+    {
+      "date": "2026-12-19",
+      "file": "tax.html",
+      "type": "observe",
+      "note": "12/6変更の14日後。表示1,901→3,123、クリック12→26、CTR0.8%。再変更せず観察継続。"
     }
   ],
   "page_metrics_history": [
@@ -1080,7 +1124,7 @@
       "impressions": 2512,
       "clicks": 19,
       "ctr": "0.8%",
-      "position": 8.0
+      "position": 8
     },
     {
       "date": "2026-12-13",
@@ -1144,7 +1188,7 @@
       "impressions": 165,
       "clicks": 6,
       "ctr": "3.6%",
-      "position": 8.0
+      "position": 8
     },
     {
       "date": "2026-12-13",
@@ -1153,6 +1197,86 @@
       "clicks": 6,
       "ctr": "4.1%",
       "position": 8.4
+    },
+    {
+      "date": "2026-12-19",
+      "file": "tax.html",
+      "impressions": 3123,
+      "clicks": 26,
+      "ctr": "0.8%",
+      "position": null
+    },
+    {
+      "date": "2026-12-19",
+      "file": "cost-of-living.html",
+      "impressions": 635,
+      "clicks": 12,
+      "ctr": "1.9%",
+      "position": null
+    },
+    {
+      "date": "2026-12-19",
+      "file": "tornado.html",
+      "impressions": 612,
+      "clicks": 10,
+      "ctr": "1.6%",
+      "position": null
+    },
+    {
+      "date": "2026-12-19",
+      "file": "customs.html",
+      "impressions": 307,
+      "clicks": 9,
+      "ctr": "2.9%",
+      "position": null
+    },
+    {
+      "date": "2026-12-19",
+      "file": "crime.html",
+      "impressions": 212,
+      "clicks": 8,
+      "ctr": "3.8%",
+      "position": null
+    },
+    {
+      "date": "2026-12-19",
+      "file": "guns.html",
+      "impressions": 158,
+      "clicks": 7,
+      "ctr": "4.4%",
+      "position": null
+    },
+    {
+      "date": "2026-12-19",
+      "file": "japanese.html",
+      "impressions": 1007,
+      "clicks": 6,
+      "ctr": "0.6%",
+      "position": null
+    },
+    {
+      "date": "2026-12-19",
+      "file": "income-tax.html",
+      "impressions": 388,
+      "clicks": 5,
+      "ctr": "1.3%",
+      "position": null
+    },
+    {
+      "date": "2026-12-19",
+      "file": "minimum-wage.html",
+      "impressions": 943,
+      "clicks": 4,
+      "ctr": "0.4%",
+      "position": 6.9
+    },
+    {
+      "date": "2026-12-19",
+      "file": "rent.html",
+      "impressions": 525,
+      "clicks": 4,
+      "ctr": "0.8%",
+      "position": null
     }
   ],
   "index_history": [
@@ -1198,6 +1322,19 @@
         "重複": 1,
         "検出-未登録": 267,
         "クロール済み-未登録": 130
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "registered": 90,
+      "unregistered": 597,
+      "reasons": {
+        "404": 140,
+        "代替ページ(canonical)": 56,
+        "リダイレクト": 4,
+        "重複": 1,
+        "検出-未登録": 265,
+        "クロール済み-未登録": 131
       }
     }
   ]
